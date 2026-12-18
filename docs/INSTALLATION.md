@@ -1,11 +1,11 @@
 # Installing Platform
 
-Platform is an unsigned technical beta for macOS 14 or later. It is not
-distributed through the Mac App Store and is not yet notarised by Apple.
+Platform is a technical beta for macOS 14 or later. The app is ad-hoc signed,
+not notarised by Apple, and not distributed through the Mac App Store.
 
 ## Install
 
-1. Download `Platform-macOS-universal-0.2.6.zip` from the
+1. Download the `Platform-macOS-universal-*.zip` asset from the
    [latest GitHub release](https://github.com/OI1ver/Platform/releases/latest).
 2. Open the ZIP and move `Platform.app` to your Applications folder.
 3. In Finder, control-click `Platform.app` and choose **Open**.
@@ -18,19 +18,22 @@ sites.
 
 ## Verify the download
 
-Each release publishes a SHA-256 checksum. In Terminal, run:
+Download `SHA256SUMS.txt` from the same release as the ZIP and keep both files
+in the same folder. If they are in Downloads, run:
 
 ```sh
-shasum -a 256 ~/Downloads/Platform-macOS-universal-0.2.6.zip
+cd ~/Downloads
+shasum -a 256 -c SHA256SUMS.txt
 ```
 
-The result must exactly match the checksum in that release's notes.
+The ZIP filename should be followed by `OK`. Keep the ZIP's original filename
+so the checksum tool can find it. If verification fails, do not open the ZIP;
+download both files again from the same release.
 
 ## Updates
 
 Use **Check for Updates…** from Platform's menu. Update archives are signed with
-Sparkle's EdDSA signing independently of the app's unsigned Apple code
-signature.
+Sparkle's EdDSA signing independently of the app's Apple code signature.
 
 Development builds made before the GitHub update feed was configured cannot
 update themselves and must be replaced manually once.
