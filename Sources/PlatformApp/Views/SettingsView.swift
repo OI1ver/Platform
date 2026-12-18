@@ -184,7 +184,7 @@ struct SettingsView: View {
                 .font(.caption)
                 .foregroundStyle(AppTheme.secondaryText)
             Link("National Rail", destination: URL(string: "https://www.nationalrail.co.uk/")!)
-            Text("MIT License · Working title and identity")
+            Link("MIT License · by oliver’s stuff", destination: URL(string: "https://0liver.uk/products/platform/")!)
                 .font(.caption2)
                 .foregroundStyle(AppTheme.secondaryText)
         }

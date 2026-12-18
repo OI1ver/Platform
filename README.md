@@ -1,4 +1,6 @@
 <img width="1440" height="456" alt="Tree (3)" src="https://github.com/user-attachments/assets/11becbb1-0318-4273-9658-fc3603fed692" />
+By [oliver’s stuff](https://0liver.uk/products/platform/).
+
 
 [![Latest release](https://img.shields.io/github/v/release/OI1ver/Platform?display_name=tag)](https://github.com/OI1ver/Platform/releases/latest)
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black)](docs/INSTALLATION.md)
